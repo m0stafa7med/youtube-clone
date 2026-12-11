@@ -26,6 +26,7 @@ services:
       AUTH0_AUDIENCE: ${AUTH0_AUDIENCE}
       AUTH0_USERINFO_ENDPOINT: ${AUTH0_USERINFO_ENDPOINT}
     networks:
+      - monitoring-net
       - youtube-internal
       - traefik-net
     labels:
@@ -61,4 +62,6 @@ networks:
   youtube-internal:
     driver: bridge
   traefik-net:
+    external: true
+  monitoring-net:
     external: true
