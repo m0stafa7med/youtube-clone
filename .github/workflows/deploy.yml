@@ -15,6 +15,10 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           script: |
+            # Stop at the first failing command so a broken build fails the pipeline
+            # instead of silently leaving the old containers running
+            set -e
+
             cd ~/projects/youtube-clone
 
             # Pull latest changes with submodules
