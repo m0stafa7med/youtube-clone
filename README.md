@@ -4,6 +4,14 @@ A full-stack video sharing platform built as a YouTube clone. Features video upl
 
 🌐 **Live Demo**: [youtube.mostafadarwesh.com](https://youtube.mostafadarwesh.com)
 
+## 📸 Screenshots
+
+### Home — featured videos with sorting and category filters
+![Home page](docs/screenshots/home.webp)
+
+### Video page — player, likes, share, save and "Up next" suggestions
+![Video page](docs/screenshots/video-page.webp)
+
 ---
 
 ## 🏗️ Architecture
